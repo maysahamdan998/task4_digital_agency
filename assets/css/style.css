@@ -1,0 +1,134 @@
+    *{box-sizing: border-box;}
+    .bg-linear-gradient{background: linear-gradient(to bottom right, #e8f1ff , #ffffff);}
+    .bg-transparent{background-color: transparent !important;}
+    .btn-bg-color{background-color: #8EADD5;}
+    .btn-border-none{border: none;}
+    .div-bg-color{background-color: #F6F6F6;}
+    .py-10{
+      padding-top: 10px !important;
+      padding-bottom: 10px !important;
+    }
+    .px-31{padding-left: 31px; padding-right: 31px;}
+    .fc-custom {color: #272D38 ;}
+    .max-w-915{max-width: 915px;}
+    .h-86{height: 86px;}
+    .m-w-392{ max-width: 392.22px;}
+    .bg-radial-gradient{background: radial-gradient(circle at right, #e8f1ff ,#ffffff, transparent);}
+    .im-w-h{width: 129px; height: 130px;}
+    .py-md-t105-b18{padding-top: 105px; padding-bottom: 18px;}
+    .fs-18{font-size:18px ;}
+    .w-fit-content{width: fit-content;}
+    .mb-32{margin-bottom: 32px;}
+    .gap-24{gap: 24px;}
+    .rounded-20{border-radius: 20px;}
+    .p-32{padding: 32px;}
+    .mb-27{margin-bottom: 27px;}
+    .fs-14{font-size: 14px;}
+    .mb-40{margin-bottom: 40px;}
+
+
+
+    /* carousel */
+    input[type="radio"]{display: none;}
+    .carousel-inner{overflow: hidden;}
+    .slider{
+    transition: transform 1s ease;
+  }
+    .control-dot{
+      width: 10px;
+      height: 10px;
+      border-radius: 50% ;
+      background-color: transparent;
+      border: 3px solid #8EADD5;
+      cursor: pointer;
+    }
+    .control-dot:hover{
+      width: 18px ;
+      height: 18px ;
+      background-color:#8EADD5;}
+    
+    .carousel-indicators{position: static;}
+    .carousel-item{transform: 0.5s ease-in-out;}
+     
+
+   /* ////////////////////// media query //////////////////// */
+
+    @media screen and (min-width:992px){
+       .container-188{
+        padding-left: 188px;
+        padding-right: 187px;}
+        .fz-md-64{font-size: 64px;}
+        .mb-md-39{margin-bottom: 39px;}
+        .px-md-31{
+          padding-left: 31px !important;
+          padding-right: 31px !important;}
+        .mb-md-136{margin-bottom: 136px;}
+        .gap-md-179{gap: 179.31px;}
+        .fz-md-48{font-size: 48px;}
+        .mb-md-45{margin-bottom: 45.91px;}
+        .gap-md-90{gap: 90px;}
+        .px-md-l75-r89{padding-left: 75px; padding-right: 89px;}
+        .mb-md-32{margin-bottom: 32px;}
+        .gap-md-72{gap: 72px;}
+        .mb-md-40{margin-bottom: 40px;}
+        .mb-md-110{margin-bottom: 110px;}
+         .card-w-h{width: 32.3%; height: 334px;}
+
+        #ind1:checked ~ .carousel-inner .slider {
+          transform: translateX(0%);
+          }
+      
+        #ind3:checked ~ .carousel-inner .slider{
+            transform: translateX(-33.5%);
+        }
+       
+        #ind5:checked ~ .carousel-inner .slider{
+            transform: translateX(-68%);
+        }
+    }
+    
+  
+
+    /* ////////////////////// media query //////////////////// */
+    @media screen and (max-width:992px){
+      
+    .container-188{padding-left: 24px; padding-right: 24px;}
+    .fz-sm-40{font-size: 40px;}
+    .px-sm-24{padding-left: 24px; padding-right: 24px;}
+    .fz-sm-14{font-size: 14px;}
+    
+     
+    .gap-sm-29{gap: 29.67px;}
+    .w-sm-70{max-width: 70px; height: 24px;}
+    .w-sm-60{max-width: 60px; height: 24px;}
+    .w-sm-80{width: 80px; height: 24px;}
+    .w-sm-49{max-width: 49px; height: 24px;}
+     
+    .mb-sm-88{margin-bottom: 88px;}
+    .mb-sm-32 {margin-bottom: 32px !important;}
+    .mb-sm-120{margin-bottom: 120px;}
+    .fz-sm-32{font-size: 32px;}
+    .mb-sm-128{margin-bottom: 128px;}
+    .mb-sm-48{margin-bottom: 48px;}
+    .px-py-sm{padding:56px 35px 48.95px 35px !important;}
+    .mb-sm-92{margin-bottom: 92px;}
+    .gap-sm-72{gap: 72px;}
+    .fs-sm-12{font-size: 12px;}
+      .card-w-h{width: 100%; height: 334px;}
+    #ind1:checked ~ .carousel-inner .slider{
+    transform: translateX(0%);
+    }
+    #ind2:checked ~ .carousel-inner .slider{
+        transform: translateX(-103%);
+    }
+    #ind3:checked ~ .carousel-inner .slider{
+        transform: translateX(-208%);
+    }
+    #ind4:checked ~ .carousel-inner .slider{
+        transform: translateX(-313%);
+    }
+    #ind5:checked ~ .carousel-inner .slider{
+        transform: translateX(-417%);
+    }
+  }
+
